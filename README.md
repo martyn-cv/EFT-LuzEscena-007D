@@ -32,8 +32,8 @@ LuzEscena es una aplicación de escritorio para gestionar solicitudes de ilumina
 
 Tipo Fórmula Ejemplo
 
- FocoLED | jornadas × watts × tarifa ($50 básico / $150 reforzado) | LUZ-0001: 2 × 10 × 150 = **$3.000** |
- Proyector | jornadas × (tarifa resolución + recargo soporte); HD $2.000, Full HD $3.500, mesa $0, trípode $500 | LUZ-0002: 3 × (3.500 + 500) = **$12.000** |
+ FocoLED  jornadas × watts × tarifa ($50 básico / $150 reforzado) | LUZ-0001: 2 × 10 × 150 = **$3.000** 
+ Proyector  jornadas × (tarifa resolución + recargo soporte) HD $2.000, Full HD $3.500, mesa $0, trípode $500  LUZ-0002: 3 × (3.500 + 500) = **$12.000** |
 
 ## Variantes asignadas
 
